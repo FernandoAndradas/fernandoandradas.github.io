@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DCF Valuation App · Fernando Andradas</title>
+<meta name="description" content="An app that values listed companies from their ticker.">
+<meta property="og:title" content="DCF Valuation App · Fernando Andradas">
+<meta property="og:description" content="An app that values listed companies from their ticker.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f1f6ff">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="es" href="../../proyectos/valorador-dcf.html">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="brand" href="../index.html">Fernando Andradas</a><nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#background">Background</a><a href="../index.html#contact">Contact</a><a class="lang" href="../../proyectos/valorador-dcf.html" hreflang="es" lang="es" aria-label="Versión en español">ES</a></nav></header>
+<main id="main">
+<section class="phero tone-dcf"><canvas class="heat" aria-hidden="true"></canvas><div class="phero-in"><header><h1 class="title" style="view-transition-name:t-dcf">DCF Valuation App</h1><p class="tag">An app that values listed companies from their ticker.</p></header></div><button class="pause" type="button" data-on="Pause animation" data-off="Resume animation" hidden>Pause animation</button></section>
+<section class="screen"><ol class="flow"><li>Ticker</li><li>Five years of free cash flow</li><li>WACC</li><li>Terminal value</li><li>Value per share versus price</li></ol>
+<div class="items two"><div class="item "><h2 class="sub">Problem</h2><p>Building a discounted cash flow model from scratch for every company takes time, and a bad data point can easily end up in a result that looks fine.</p></div><div class="item "><h2 class="sub">What I did</h2><p>A web app that downloads company data, projects five years of free cash flow, calculates WACC and terminal value, and compares value per share with the market price. It includes scenarios, sensitivity tables, twelve ratios and a screener that applies the same assumptions to a list of companies, the IBEX 35 by default.</p></div><div class="item "><h2 class="sub">Result</h2><p>A working app that exports the model to Excel, with 100 automated tests passing. It warns you when a result is unreliable: when terminal value exceeds 85% of the total, when beta makes no economic sense, or when the company is a bank, where this method does not apply.</p></div><div class="item "><h2 class="sub">Limits</h2><p>Data comes from Yahoo Finance, a free and unofficial source. Professional work would require checking it against the annual accounts.</p></div></div>
+<div class="foot"><div class="item tools"><h2 class="sub">Tools</h2><p>Python, Streamlit, pandas, Plotly, yfinance and pytest.</p></div><p class="fine">Educational tool. Not investment advice.</p></div></section>
+<section class="next tone-ia"><a href="ai-bubble.html"><span>Next project</span><strong>Is there an AI bubble?</strong></a><p><a href="../index.html#projects">All projects</a></p></section>
+<section class="dark end"><footer class="fine"><p>© 2026 Fernando Andradas. The analyses on this site are educational and do not constitute investment advice. Opinions are my own and do not represent Bankinter or any other organisation.</p></footer></section>
+</main>
+</body>
+</html>

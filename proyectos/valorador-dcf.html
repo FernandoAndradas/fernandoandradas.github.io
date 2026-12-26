@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valorador DCF · Fernando Andradas</title>
+<meta name="description" content="Una aplicación que valora empresas cotizadas a partir de su ticker.">
+<meta property="og:title" content="Valorador DCF · Fernando Andradas">
+<meta property="og:description" content="Una aplicación que valora empresas cotizadas a partir de su ticker.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f1f6ff">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="../en/projects/dcf-valuation-app.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="bar"><a class="brand" href="../index.html">Fernando Andradas</a><nav aria-label="Principal"><a href="../index.html#proyectos">Proyectos</a><a href="../index.html#trayectoria">Trayectoria</a><a href="../index.html#contacto">Contacto</a><a class="lang" href="../en/projects/dcf-valuation-app.html" hreflang="en" lang="en" aria-label="English version">EN</a></nav></header>
+<main id="main">
+<section class="phero tone-dcf"><canvas class="heat" aria-hidden="true"></canvas><div class="phero-in"><header><h1 class="title" style="view-transition-name:t-dcf">Valorador DCF</h1><p class="tag">Una aplicación que valora empresas cotizadas a partir de su ticker.</p></header></div><button class="pause" type="button" data-on="Pausar animación" data-off="Reanudar animación" hidden>Pausar animación</button></section>
+<section class="screen"><ol class="flow"><li>Ticker</li><li>Cinco años de flujo de caja libre</li><li>WACC</li><li>Valor terminal</li><li>Valor por acción frente al precio</li></ol>
+<div class="items two"><div class="item "><h2 class="sub">Problema</h2><p>Montar un descuento de flujos desde cero para cada empresa lleva tiempo, y es fácil que un dato erróneo acabe en un resultado que parece bueno.</p></div><div class="item "><h2 class="sub">Qué hice</h2><p>Una aplicación web que descarga los datos de la empresa, proyecta cinco años de flujo de caja libre, calcula el WACC y el valor terminal, y compara el valor por acción con el precio. Incluye escenarios, sensibilidad, doce ratios y un buscador que aplica los mismos supuestos a una lista de empresas, por defecto el IBEX 35.</p></div><div class="item "><h2 class="sub">Resultado</h2><p>Una aplicación que funciona y exporta el modelo a Excel, con 100 pruebas automáticas superadas. Avisa cuando el resultado no es fiable: si el valor terminal pesa más del 85 % del total, si la beta no tiene sentido económico o si la empresa es un banco, donde este método no sirve.</p></div><div class="item "><h2 class="sub">Límites</h2><p>Los datos vienen de Yahoo Finance, una fuente gratuita y no oficial. Para un trabajo profesional hay que contrastarlos con las cuentas anuales.</p></div></div>
+<div class="foot"><div class="item tools"><h2 class="sub">Herramientas</h2><p>Python, Streamlit, pandas, Plotly, yfinance y pytest.</p></div><p class="fine">Herramienta educativa. No es asesoramiento de inversión.</p></div></section>
+<section class="next tone-ia"><a href="burbuja-ia.html"><span>Siguiente proyecto</span><strong>¿Hay una burbuja en la IA?</strong></a><p><a href="../index.html#proyectos">Todos los proyectos</a></p></section>
+<section class="dark end"><footer class="fine"><p>© 2026 Fernando Andradas. Los análisis de esta web son educativos y no constituyen asesoramiento de inversión. Las opiniones son mías y no representan a Bankinter ni a ninguna otra entidad.</p></footer></section>
+</main>
+</body>
+</html>
