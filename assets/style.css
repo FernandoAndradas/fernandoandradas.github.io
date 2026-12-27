@@ -140,6 +140,10 @@ blockquote p{font-size:clamp(1.4rem,2.6vw,2.3rem);line-height:1.25;font-weight:6
 .val,.plot .dot,.col b,.cols svg{transition:opacity .5s .45s}
 
 /* Gráficos */
+.shot{display:grid;gap:.9rem;max-width:72rem}
+.shot a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{color:var(--muted);max-width:65ch}
 .chart{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;width:100%}
 .chart .sub{color:var(--ink);margin:0;font-size:clamp(1.8rem,4.2vw,3.6rem);letter-spacing:-.025em;line-height:1.08;max-width:22ch}
 .chart-desc{margin-top:1rem;color:var(--muted);font-size:1.1rem;max-width:50ch}
